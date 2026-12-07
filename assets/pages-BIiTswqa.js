@@ -1,0 +1,1 @@
+import{q as e}from"./vendor-vue-DbfkcB-x.js";import{gr as t,sr as n,tr as r,yr as i}from"./shared-common-CWDfzpPT.js";var a=n({__name:`index`,setup(n){let a=e();return t(()=>{a.push(`/startPages`)}),(e,t)=>(i(),r(`div`))}});export{a as default};
